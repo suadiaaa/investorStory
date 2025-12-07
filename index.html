@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Investor Stories - Investment Platform</title>
+    <!-- 引入 Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- 連結外部 CSS 檔案 -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <!-- 頁面標頭 -->
+        <header class="section-header">
+            <span class="section-label">Success Stories</span>
+            <h1 class="section-title">投資者實戰案例</h1>
+            <p class="section-desc">
+                探索不同背景的投資者如何運用我們的數據驅動工具，實現資產配置最佳化與財富增長。
+            </p>
+        </header>
+
+        <!-- 卡片網格 -->
+        <div class="stories-grid">
+
+            <!-- Card 1: 穩健型 -->
+            <article class="story-card">
+                <div class="card-header">
+                    <div class="avatar-wrapper">
+                        <img src="https://i.pravatar.cc/150?img=11" alt="James Wu" class="avatar">
+                    </div>
+                    <div class="investor-meta">
+                        <span class="investor-name">James Wu</span>
+                        <div class="investor-type">
+                            <span class="type-badge">退休規劃</span>
+                            <span class="type-badge">穩健型</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card-body">
+                    <h3 class="story-headline">「透過自動化定投，我不再需要每天盯盤焦慮。」</h3>
+                    <p class="story-quote">利用平台的智動平衡功能，在市場波動期間依然保持了穩定的現金流。</p>
+                </div>
+
+                <div class="stats-container">
+                    <div class="kpi-grid">
+                        <div class="kpi-item">
+                            <div class="kpi-label">年化報酬率 (APY)</div>
+                            <div class="kpi-value highlight">8.5%</div>
+                        </div>
+                        <div class="kpi-item">
+                            <div class="kpi-label">總收益</div>
+                            <div class="kpi-value">+$42,500</div>
+                        </div>
+                        <div class="kpi-item">
+                            <div class="kpi-label">持倉時間</div>
+                            <div class="kpi-value">3.5 年</div>
+                        </div>
+                        <div class="kpi-item">
+                            <div class="kpi-label">資產類型</div>
+                            <div class="kpi-value">ETF 組合</div>
+                        </div>
+                    </div>
+
+                    <!-- 穩健成長曲線 -->
+                    <div class="chart-area">
+                        <span class="chart-label">+24% Growth</span>
+                        <svg class="sparkline" viewBox="0 0 100 30" preserveAspectRatio="none">
+                            <defs>
+                                <linearGradient id="grad1" x1="0%" y1="0%" x2="0%" y2="100%">
+                                    <stop offset="0%" style="stop-color:var(--accent-color);stop-opacity:0.2" />
+                                    <stop offset="100%" style="stop-color:var(--accent-color);stop-opacity:0" />
+                                </linearGradient>
+                            </defs>
+                            <path d="M0,25 Q20,20 40,15 T100,5" fill="none" stroke="var(--accent-color)" stroke-width="2" />
+                            <path d="M0,25 Q20,20 40,15 T100,5 V30 H0 Z" fill="url(#grad1)" stroke="none" />
+                        </svg>
+                    </div>
+                </div>
+
+                <div class="card-footer">
+                    <a href="#" class="btn-link">
+                        查看完整策略分析
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                    </a>
+                </div>
+            </article>
+
+            <!-- Card 2: 積極成長型 -->
+            <article class="story-card">
+                <div class="card-header">
+                    <div class="avatar-wrapper">
+                        <img src="https://i.pravatar.cc/150?img=5" alt="Sarah Chen" class="avatar">
+                    </div>
+                    <div class="investor-meta">
+                        <span class="investor-name">Sarah Chen</span>
+                        <div class="investor-type">
+                            <span class="type-badge">科技業</span>
+                            <span class="type-badge">積極型</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card-body">
+                    <h3 class="story-headline">「數據回測工具讓我抓住了科技股的回調機遇。」</h3>
+                    <p class="story-quote">從單憑直覺到依靠數據決策，我的投資組合在兩年內實現了翻倍成長。</p>
+                </div>
+
+                <div class="stats-container">
+                    <div class="kpi-grid">
+                        <div class="kpi-item">
+                            <div class="kpi-label">年化報酬率 (APY)</div>
+                            <div class="kpi-value highlight">22.4%</div>
+                        </div>
+                        <div class="kpi-item">
+                            <div class="kpi-label">總收益</div>
+                            <div class="kpi-value">+$128k</div>
+                        </div>
+                        <div class="kpi-item">
+                            <div class="kpi-label">最大回撤</div>
+                            <div class="kpi-value">-12%</div>
+                        </div>
+                        <div class="kpi-item">
+                            <div class="kpi-label">主要持倉</div>
+                            <div class="kpi-value">成長股</div>
+                        </div>
+                    </div>
+
+                    <!-- 波動向上曲線 -->
+                    <div class="chart-area">
+                        <span class="chart-label">+110% Growth</span>
+                        <svg class="sparkline" viewBox="0 0 100 30" preserveAspectRatio="none">
+                            <defs>
+                                <linearGradient id="grad2" x1="0%" y1="0%" x2="0%" y2="100%">
+                                    <stop offset="0%" style="stop-color:var(--accent-color);stop-opacity:0.2" />
+                                    <stop offset="100%" style="stop-color:var(--accent-color);stop-opacity:0" />
+                                </linearGradient>
+                            </defs>
+                            <path d="M0,28 L10,20 L20,25 L30,15 L40,18 L50,10 L60,12 L70,5 L80,8 L90,2 L100,4" fill="none" stroke="var(--accent-color)" stroke-width="2" />
+                             <path d="M0,28 L10,20 L20,25 L30,15 L40,18 L50,10 L60,12 L70,5 L80,8 L90,2 L100,4 V30 H0 Z" fill="url(#grad2)" stroke="none" />
+                        </svg>
+                    </div>
+                </div>
+
+                <div class="card-footer">
+                    <a href="#" class="btn-link">
+                        查看完整策略分析
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                    </a>
+                </div>
+            </article>
+
+            <!-- Card 3: 早期風險投資 -->
+            <article class="story-card">
+                <div class="card-header">
+                    <div class="avatar-wrapper">
+                        <img src="https://i.pravatar.cc/150?img=60" alt="Michael Torres" class="avatar">
+                    </div>
+                    <div class="investor-meta">
+                        <span class="investor-name">Michael Torres</span>
+                        <div class="investor-type">
+                            <span class="type-badge">天使投資</span>
+                            <span class="type-badge">高風險</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card-body">
+                    <h3 class="story-headline">「專注於新興市場，小額分散帶來意想不到的驚喜。」</h3>
+                    <p class="story-quote">平台提供的 AI 風險評估模型，幫我過濾掉了 80% 的無效項目。</p>
+                </div>
+
+                <div class="stats-container">
+                    <div class="kpi-grid">
+                        <div class="kpi-item">
+                            <div class="kpi-label">投報倍數 (MOIC)</div>
+                            <div class="kpi-value highlight">3.5x</div>
+                        </div>
+                        <div class="kpi-item">
+                            <div class="kpi-label">投資項目數</div>
+                            <div class="kpi-value">12</div>
+                        </div>
+                        <div class="kpi-item">
+                            <div class="kpi-label">退出回報</div>
+                            <div class="kpi-value">+$85k</div>
+                        </div>
+                        <div class="kpi-item">
+                            <div class="kpi-label">策略</div>
+                            <div class="kpi-value">種子輪</div>
+                        </div>
+                    </div>
+
+                    <!-- 指數型成長曲線 -->
+                    <div class="chart-area">
+                        <span class="chart-label">J-Curve Effect</span>
+                        <svg class="sparkline" viewBox="0 0 100 30" preserveAspectRatio="none">
+                            <defs>
+                                <linearGradient id="grad3" x1="0%" y1="0%" x2="0%" y2="100%">
+                                    <stop offset="0%" style="stop-color:var(--accent-color);stop-opacity:0.2" />
+                                    <stop offset="100%" style="stop-color:var(--accent-color);stop-opacity:0" />
+                                </linearGradient>
+                            </defs>
+                            <path d="M0,28 C30,28 50,25 70,15 S90,5 100,0" fill="none" stroke="var(--accent-color)" stroke-width="2" />
+                            <path d="M0,28 C30,28 50,25 70,15 S90,5 100,0 V30 H0 Z" fill="url(#grad3)" stroke="none" />
+                        </svg>
+                    </div>
+                </div>
+
+                <div class="card-footer">
+                    <a href="#" class="btn-link">
+                        查看完整策略分析
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                    </a>
+                </div>
+            </article>
+
+        </div>
+    </div>
+
+</body>
+</html>
